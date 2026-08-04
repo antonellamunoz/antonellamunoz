@@ -13,13 +13,7 @@
 
 ## Connect With Me 
 
-<a href="https://www.linkedin.com/in/antonella-m-723b2014a/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/>
-</a>
-
-<a href="mailto:antonellamunoz1989@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail" alt="Email"/>
-</a>
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/antonella-m-723b2014a/) [![Gmail](https://skillicons.dev/icons?i=gmail)](mailto:antonellamunoz1989@gmail.com)
 
 ## GitHub Stats
 
