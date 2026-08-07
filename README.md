@@ -17,9 +17,10 @@
 
 ## GitHub Stats
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=antonellamunoz1989&show_icons=true&include_all_commits=true&theme=vision-friendly-dark)](https://github-stats-extended.vercel.app/api?username=antonellamunoz1989&show_icons=true&include_all_commits=true&theme=vision-friendly-dark)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=antonellamunoz&show_icons=true&include_all_commits=true&theme=dark)](https://github-stats-extended.vercel.app/api?username=antonellamunoz&show_icons=true&include_all_commits=true&theme=dark)
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=antonellamunoz1989&layout=compact&langs_count=5&theme=vision-friendly-dark)](https://github-stats-extended.vercel.app/api/top-langs?username=antonellamunoz1989&layout=compact&langs_count=5&theme=vision-friendly-dark)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=antonellamunoz&layout=compact&langs_count=5&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=antonellamunoz&layout=compact&langs_count=5&theme=dark)
+
 
 
 
