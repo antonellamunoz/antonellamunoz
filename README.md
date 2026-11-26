@@ -9,7 +9,7 @@
 
 ## Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,bash,git,github,vscode,wordpress)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,bash,git,github,vscode,wordpress,figma)](https://skillicons.dev)
 
 ## Connect With Me 
 
